@@ -1,5 +1,4 @@
-## Medals
-
+## Medals (updated July 26, 2026)
 
 Medal | Emoji | Emoji Code | Condition | Can be Stolen? | Real-time announcement
 -- | -- | -- | -- | -- | --
@@ -17,3 +16,12 @@ Latest Overall Check-in | 🌚 | :new_moon_with_face: | Latest local clock time 
 Earliest Weekly Check-in | ☀️ | :sunny: | Earliest local clock time in the current week | Yes | Yes
 Latest Weekly Check-in | 🌙 | :crescent_moon: | Latest local clock time in the current week | Yes | Yes
 
+## Podium Achievements (updated July 26, 2026)
+
+Achievement | Emoji | Emoji Code | Condition | Can be Stolen? | Real-time announcement
+-- | -- | -- | -- | -- | --
+1st Place | 🥇 | :first_place_medal: | Highest total challenge points (top of calculate_total_score) | No | No (end-of-challenge results only)
+2nd Place | 🥈 | :second_place_medal: | 2nd-highest total challenge points | No | No (end-of-challenge results only)
+3rd Place | 🥉 | :third_place_medal: | 3rd-highest total challenge points | No | No (end-of-challenge results only)
+Club 60 | 🌟 | :star2: | Total challenge points ≥ 60 | No | No (end-of-challenge results only)
+Club 50 | ⭐ | :star: | Total challenge points ≥ 50 | No | No (end-of-challenge results only)
