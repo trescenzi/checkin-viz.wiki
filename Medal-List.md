@@ -1,14 +1,19 @@
-| Medal                | Emoji | Emoji Code                                        | Condition                                    | Can be Stolen? | Real-time announcement |
-| -------------------- | ----- | ------------------------------------------------- | -------------------------------------------- | -------------- | ---------------------- |
-| Green                | 🟩    | [code](https://www.compart.com/en/unicode/U+1F7E9) | 5 check-ins that week                        | No             | Yes
-| Gold                 | 🏅    | [code](https://www.compart.com/en/unicode/U+1F3C5) |7 check-ins that week                        | No             | Yes
-| First to Green       | ❇     | [code](https://www.compart.com/en/unicode/U+2747)  | First person with 5 check-ins that week      | No             | Yes
-| Club 50              | ⭐    | [code](https://www.compart.com/en/unicode/U+2B50)  | Get 50 points in a single challenge          | No             | Yes
-| Club 60              | 🌟    | [code](https://www.compart.com/en/unicode/U+1F31F) | Get 60 points in a single challenge          | No             | Yes
-| Highest Weekly Tier  | 💪    | [code](https://www.compart.com/en/unicode/U+1F4AA) | Highest tier checked-in that week            | Yes            | Yes
-| Highest Tier Overall | 🏋️    | [code](https://www.compart.com/en/unicode/U+1F3CB) | Highest tier checked-in that challenge       | Yes            | Yes
-| Latest Check-in      | 🌚    | [code](https://www.compart.com/en/unicode/U+1F31A) | Latest check-in that week by time-of-day     | Yes            | Yes
-| Earliest Check-in    | 🌞    | [code](https://www.compart.com/en/unicode/U+1F31E) | Earliest check-in that week by time-of-day   | Yes            | Yes
-| 1st Place            | 🥇    | [code](https://www.compart.com/en/unicode/U+1F947) | Highest score in the whole challenge         | Yes            | No
-| 2nd Place            | 🥈    | [code](https://www.compart.com/en/unicode/U+1F948) | 2nd highest score in the whole challenge     | Yes            | No
-| 3rd Place            | 🥉    | [code](https://www.compart.com/en/unicode/U+1F949) | 3rd highest score in the whole challenge     | Yes            | No
+## Medals
+
+
+Medal | Emoji | Emoji Code | Condition | Can be Stolen? | Real-time announcement
+-- | -- | -- | -- | -- | --
+All Gold | ⭐ | :star: | Gold Week earned for every non-bye week in the challenge | No | Yes
+All Green | ❇️ | :sparkle: | Green Week earned for every non-bye week in the challenge | No | Yes
+Highest Overall Tier | 🏋 | :person_lifting_weights: | Highest tier check-in across the whole challenge (first if tied) | Yes | Yes
+Highest Weekly Tier | 💪 | :muscle: | Highest tier check-in in the current week (first if tied) | Yes | Yes
+Gold Week | 🏅 | :sports_medal: | 7 distinct check-in days in the week | No | Yes
+Green Week | 🟩 | :green_square: | 5 distinct check-in days in the week | No | Yes
+Red Week | 🟥 | :red_square: | 5 distinct days with T3+ check-ins in the week | No | Yes
+Diamond Week | 💎 | :gem: | 7 distinct days with T3+ check-ins in the week | No | Yes
+First to Green | ✳️ | :eight_spoked_asterisk: | First person in the week to reach 5 distinct check-in days | No | Yes
+Earliest Overall Check-in | 🌞 | :sun_with_face: | Earliest local clock time across the whole challenge | Yes | Yes
+Latest Overall Check-in | 🌚 | :new_moon_with_face: | Latest local clock time across the whole challenge | Yes | Yes
+Earliest Weekly Check-in | ☀️ | :sunny: | Earliest local clock time in the current week | Yes | Yes
+Latest Weekly Check-in | 🌙 | :crescent_moon: | Latest local clock time in the current week | Yes | Yes
+
